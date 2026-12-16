@@ -1,0 +1,11 @@
+Place your Mee Chiet photos in this folder.
+
+Suggested filenames:
+- hero-noodles.jpg
+- beef-stew.jpg
+- minced-pork.jpg
+- chicken-soup.jpg
+- shrimp-sour-soup.jpg
+- noodle-event.jpg
+
+Then update the matching image src paths in index.html as described in the instructions.
